@@ -1,0 +1,19 @@
+PT:const fmtR = n => 'R$ ' + fmtN(Math.round(n||0));
+EN:const FX = 0.18187; /* BRL -> USD, BCE 27/11/2026 */ const fmtR = n => 'US$ ' + fmtN(Math.round(n||0));
+ES:const FX = 0.16599; /* BRL -> EUR, BCE 27/11/2026 */ const fmtR = n => fmtN(Math.round(n||0)) + ' €';
+@@
+PT:  cats.forEach(c=>{ if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
+EN:  cats.forEach(c=>{ c[2]=c[2]*FX; if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
+ES:  cats.forEach(c=>{ c[2]=c[2]*FX; if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
+@@
+PT:${fmtR(IDX[regiao(p)]*.85)}
+EN:${fmtR(IDX[regiao(p)]*.85*FX)}
+ES:${fmtR(IDX[regiao(p)]*.85*FX)}
+@@
+PT:Replace any amount with your own quote. Amounts in Brazilian reais (R$). <span
+EN:Replace any amount with your own quote. Amounts in US dollars, converted from Brazilian reais at the European Central Bank rate of November 27, 2026 (US$ 1 = R$ 5.50). <span
+ES:Replace any amount with your own quote. Amounts in US dollars, converted from Brazilian reais at the European Central Bank rate of November 27, 2026 (US$ 1 = R$ 5.50). <span
+@@
+PT:Cambia cualquier valor por tu cotización. Valores en reales brasileños (R$). <span
+EN:Cambia cualquier valor por tu cotización. Valores en euros, convertidos de reales brasileños al cambio del Banco Central Europeo del 27 de noviembre de 2026 (1 € = R$ 6,02). <span
+ES:Cambia cualquier valor por tu cotización. Valores en euros, convertidos de reales brasileños al cambio del Banco Central Europeo del 27 de noviembre de 2026 (1 € = R$ 6,02). <span
