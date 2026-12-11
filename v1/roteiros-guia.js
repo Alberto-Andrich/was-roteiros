@@ -68,7 +68,7 @@ pt:{
  tipoO:[['expedicao','Expedição'],['aventura','Aventura'],['esportiva','Esportiva'],['contemplacao','Contemplação'],['cultural','Cultural'],['fotografica','Fotográfica'],['cinema','Cinematográfica'],['ciencia','Ciência e voluntariado'],['passeio','Passeio de um dia'],['familia','Em família']],
  meses:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'], mesQ:'Mês', anoQ:'Ano', naoSei:'Ainda não sei',
  sim:'Sim', nao:'Não',
- dif:['Fácil','Fácil','Moderado','Exigente','Muito exigente','Extremo'], melhor:'Melhor época', nenhum:'Nenhum por enquanto, prefiro escolher no mapa', semSug:'Não achamos lugares com todas essas escolhas. Mostramos os mais próximos do que você pediu.',
+ dif:['Fácil','Fácil','Moderado','Exigente','Muito exigente','Extremo'], melhor:'Melhor época', boa:'Boa época', nenhum:'Nenhum por enquanto, prefiro escolher no mapa', semSug:'Não achamos lugares com todas essas escolhas. Mostramos os mais próximos do que você pediu.',
  rNome:'Nome', rTipo:'Tipo', rQuem:'Quem vai', rQuando:'Quando', rDur:'Duração', rLug:'Lugares', rPess:'pessoas', semLug:'Nenhum lugar ainda',
  nomePad:'Meu roteiro', pronto:'Seu roteiro está pronto', prontoT:'Criamos o roteiro com {n} lugares. Agora revise cada etapa à esquerda, a começar pelo mapa. Quer ver como usar o construtor',
  prontoT0:'Criamos o roteiro. Agora escolha os lugares no mapa e revise cada etapa à esquerda. Quer ver como usar o construtor',
@@ -124,7 +124,7 @@ en:{
  tipoO:[['expedicao','Expedition'],['aventura','Adventure'],['esportiva','Sport'],['contemplacao','Contemplation'],['cultural','Cultural'],['fotografica','Photography'],['cinema','Filmmaking'],['ciencia','Science and volunteering'],['passeio','Day trip'],['familia','Family']],
  meses:['January','February','March','April','May','June','July','August','September','October','November','December'], mesQ:'Month', anoQ:'Year', naoSei:'Not sure yet',
  sim:'Yes', nao:'No',
- dif:['Easy','Easy','Moderate','Demanding','Very demanding','Extreme'], melhor:'Best season', nenhum:'None for now, I would rather choose on the map', semSug:'We found no places matching all those choices. Here are the closest to what you asked for.',
+ dif:['Easy','Easy','Moderate','Demanding','Very demanding','Extreme'], melhor:'Best season', boa:'Good season', nenhum:'None for now, I would rather choose on the map', semSug:'We found no places matching all those choices. Here are the closest to what you asked for.',
  rNome:'Name', rTipo:'Type', rQuem:'Who is going', rQuando:'When', rDur:'Length', rLug:'Places', rPess:'people', semLug:'No places yet',
  nomePad:'My journey', pronto:'Your journey is ready', prontoT:'We created the journey with {n} places. Now review each step on the left, starting with the map. Would you like to see how to use the planner',
  prontoT0:'We created the journey. Now choose places on the map and review each step on the left. Would you like to see how to use the planner',
@@ -180,7 +180,7 @@ es:{
  tipoO:[['expedicao','Expedición'],['aventura','Aventura'],['esportiva','Deportiva'],['contemplacao','Contemplación'],['cultural','Cultural'],['fotografica','Fotográfica'],['cinema','Cinematográfica'],['ciencia','Ciencia y voluntariado'],['passeio','Paseo de un día'],['familia','En familia']],
  meses:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], mesQ:'Mes', anoQ:'Año', naoSei:'Todavía no lo sé',
  sim:'Sí', nao:'No',
- dif:['Fácil','Fácil','Moderado','Exigente','Muy exigente','Extremo'], melhor:'Mejor época', nenhum:'Ninguno por ahora, prefiero elegir en el mapa', semSug:'No encontramos lugares con todas esas elecciones. Mostramos los más cercanos a lo que pediste.',
+ dif:['Fácil','Fácil','Moderado','Exigente','Muy exigente','Extremo'], melhor:'Mejor época', boa:'Buena época', nenhum:'Ninguno por ahora, prefiero elegir en el mapa', semSug:'No encontramos lugares con todas esas elecciones. Mostramos los más cercanos a lo que pediste.',
  rNome:'Nombre', rTipo:'Tipo', rQuem:'Quién va', rQuando:'Cuándo', rDur:'Duración', rLug:'Lugares', rPess:'personas', semLug:'Todavía ningún lugar',
  nomePad:'Mi itinerario', pronto:'Tu itinerario está listo', prontoT:'Creamos el itinerario con {n} lugares. Ahora revisa cada etapa a la izquierda, empezando por el mapa. ¿Quieres ver cómo usar el planificador?',
  prontoT0:'Creamos el itinerario. Ahora elige los lugares en el mapa y revisa cada etapa a la izquierda. ¿Quieres ver cómo usar el planificador?',
@@ -236,7 +236,7 @@ fr:{
  tipoO:[['expedicao','Expédition'],['aventura','Aventure'],['esportiva','Sportif'],['contemplacao','Contemplation'],['cultural','Culturel'],['fotografica','Photographique'],['cinema','Cinématographique'],['ciencia','Science et bénévolat'],['passeio','Sortie d’une journée'],['familia','En famille']],
  meses:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'], mesQ:'Mois', anoQ:'Année', naoSei:'Je ne sais pas encore',
  sim:'Oui', nao:'Non',
- dif:['Facile','Facile','Modéré','Exigeant','Très exigeant','Extrême'], melhor:'Meilleure saison', nenhum:'Aucun pour l’instant, je préfère choisir sur la carte', semSug:'Aucun lieu ne correspond à tous ces choix. Voici les plus proches de votre demande.',
+ dif:['Facile','Facile','Modéré','Exigeant','Très exigeant','Extrême'], melhor:'Meilleure saison', boa:'Bonne saison', nenhum:'Aucun pour l’instant, je préfère choisir sur la carte', semSug:'Aucun lieu ne correspond à tous ces choix. Voici les plus proches de votre demande.',
  rNome:'Nom', rTipo:'Type', rQuem:'Qui part', rQuando:'Quand', rDur:'Durée', rLug:'Lieux', rPess:'personnes', semLug:'Aucun lieu pour l’instant',
  nomePad:'Mon itinéraire', pronto:'Votre itinéraire est prêt', prontoT:'Nous avons créé l’itinéraire avec {n} lieux. Relisez maintenant chaque étape à gauche, en commençant par la carte.',
  prontoT0:'Nous avons créé l’itinéraire. Choisissez maintenant les lieux sur la carte et relisez chaque étape à gauche.',
@@ -295,7 +295,7 @@ const st=document.createElement('style');st.textContent=
 '.wrt-f .barra{height:4px;background:rgba(255,255,255,.08);flex:none}.wrt-f .barra i{display:block;height:100%;background:#b90000;transition:width .35s ease}'+
 '.wrt-f .corpo{flex:1 1 auto;overflow:auto;padding:22px 26px 14px;display:flex;flex-direction:column;gap:10px}'+
 '.wrt-f .k{margin:0;font:700 11px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ff4d4d;display:flex;align-items:center;gap:8px}.wrt-f .k:before{content:"";width:8px;height:8px;background:#b90000}'+
-'.wrt-f .k span{margin-left:auto;color:#9aa3ad;letter-spacing:.06em}'+
+'.wrt-f .k{padding-right:44px}.wrt-f .k span{margin-left:auto;color:#9aa3ad;letter-spacing:.06em}'+
 '.wrt-f h2{margin:0;padding-right:30px;font:800 clamp(20px,2.4vw,26px)/1.2 Montserrat,system-ui,sans-serif;color:#fff}'+
 '.wrt-f p.t{margin:0;color:#b8c0c8;font-size:15px;line-height:1.5}'+
 '.wrt-f .dica{font:600 12px/1.2 Montserrat,system-ui,sans-serif;color:#9aa3ad;letter-spacing:.04em;text-transform:uppercase;margin-top:4px}'+
@@ -504,24 +504,24 @@ function cartao(){
   if(k==='nome'){opcional=true;h+='<input type="text" id="wrt-in" maxlength="80" placeholder="'+esc(q[2])+'" value="'+esc(R.nome||'')+'">'}
   else if(k==='intencao'){opcional=true;h+='<textarea id="wrt-in" maxlength="300" placeholder="'+esc(q[2])+'">'+esc(R.intencao||'')+'</textarea>'}
   else if(k==='pessoas'){const v=R.pessoas||(R.quem==='familia'?4:R.quem==='equipe'?3:4);h+='<input type="number" id="wrt-in" min="1" max="60" inputmode="numeric" value="'+v+'">'}
-  else if(k==='tipos'){multiMax=3;const sel=R.tipos||[];h+='<p class="dica">'+esc(TX.fAte.replace('{n}',3))+'</p><div class="ops duas" role="group">'+TX.tipoO.map(([v,n])=>{const i=sel.indexOf(v);return opBtn('multi',v,i>=0,n,'',{ord:i===0?({pt:'principal',en:'main',es:'principal',fr:'principal'})[L]:''})}).join('')+'</div>'}
+  else if(k==='tipos'){multiMax=3;const sel=R.tipos||[];h+='<div class="ops duas" role="group">'+TX.tipoO.map(([v,n])=>{const i=sel.indexOf(v);return opBtn('multi',v,i>=0,n,'',{ord:i===0?({pt:'principal',en:'main',es:'principal',fr:'principal'})[L]:''})}).join('')+'</div>'}
   else if(k==='quem'){h+='<div class="ops" role="radiogroup">'+TX.quemO.map(([v,n])=>opBtn('um',v,R.quem===v,n)).join('')+'</div>'}
   else if(k==='exp'){h+='<div class="ops" role="radiogroup">'+TX.expO.map(([v,n,s])=>opBtn('um',v,R.exp===v,n,s)).join('')+'</div>'}
   else if(k==='ritmo'){h+='<div class="ops" role="radiogroup">'+TX.ritmoO.map(([v,n,s])=>opBtn('um',v,R.ritmo===v,n,s)).join('')+'</div>'}
   else if(k==='regiao'){h+='<div class="ops duas" role="radiogroup">'+TX.regO.map(([v,n])=>opBtn('um',v,R.regiao===v,n)).join('')+'</div>'}
-  else if(k==='interesses'){opcional=true;multiMax=4;const sel=R.interesses||[];h+='<p class="dica">'+esc(TX.fAte.replace('{n}',4))+' · '+esc(TX.fOpc)+'</p><div class="ops duas" role="group">'+D.layers.map(l=>opBtn('multi',l.k,sel.includes(l.k),layNome(l),'',{cor:l.cor})).join('')+'</div>'}
+  else if(k==='interesses'){opcional=true;multiMax=4;const sel=R.interesses||[];h+='<div class="ops duas" role="group">'+D.layers.map(l=>opBtn('multi',l.k,sel.includes(l.k),layNome(l),'',{cor:l.cor})).join('')+'</div>'}
   else if(k==='duracao'){h+='<div class="ops" role="radiogroup">'+TX.durO.map(([v,n])=>opBtn('um',v,R.duracao===v,n)).join('')+'</div>'}
   else if(k==='drone'){h+='<div class="ops duas" role="radiogroup">'+[['1',TX.sim],['0',TX.nao]].map(([v,n])=>opBtn('um',v,R.drone===v,n)).join('')+'</div>'}
-  else if(k==='quando'){const hoje=new Date(),a0=hoje.getFullYear();const anos=[a0,a0+1,a0+2];
+  else if(k==='quando'){const hoje=new Date(),a0=hoje.getFullYear(),aP=new Date(a0,hoje.getMonth()+2,1).getFullYear();if(!R.ano)R.ano=String(aP);const anos=[a0,a0+1,a0+2];
     h+='<div class="dois"><label class="lbl">'+esc(TX.mesQ)+'<select id="wrt-mes"><option value="">'+esc(TX.naoSei)+'</option>'+TX.meses.map((m,i)=>'<option value="'+(i+1)+'"'+(+R.mes===i+1?' selected':'')+'>'+esc(m)+'</option>').join('')+'</select></label>'+
        '<label class="lbl">'+esc(TX.anoQ)+'<select id="wrt-ano">'+anos.map(a=>'<option'+(+R.ano===a?' selected':'')+'>'+a+'</option>').join('')+'</select></label></div>'}
   else if(k==='lugares'){const s=sugestoes(R);F.sug=s.lista;
-    if(!R.lugares||R._sugChave!==chaveSug(R)){R.lugares=s.lista.slice(0,NLUG[R.duracao]||3).map(ref);R._sugChave=chaveSug(R)}
+    if(!R.lugares||R._sugChave!==chaveSug(R)){R.lugares=preSel(s.lista,NLUG[R.duracao]||3).map(ref);R._sugChave=chaveSug(R)}
     if(s.aviso)h+='<p class="aviso">'+esc(TX.semSug)+'</p>';
     const m=R.mes?+R.mes:0;
-    h+='<div class="ops" role="group">'+s.lista.map(p=>{const L0=LAY[p.l];const me=(p.me||[]).map(x=>TX.meses[x-1].slice(0,3)).join(', ');
-      const sub=layNome(L0)+' · '+(p.pa||'')+' · '+TX.dif[p.d||1]+(me?' · '+TX.melhor+' '+me:'');
-      return opBtn('multi',ref(p),R.lugares.includes(ref(p)),p.n,sub,{cls:'lug',ft:p.ft||'',ord:m&&(p.me||[]).includes(m)?'★':''})}).join('')+
+    h+='<div class="ops" role="group">'+s.lista.map(p=>{const L0=LAY[p.l];
+      const sub=layNome(L0)+' · '+(p.pa||'')+' · '+TX.dif[p.d||1];
+      return opBtn('multi',ref(p),R.lugares.includes(ref(p)),p.n,sub,{cls:'lug',ft:p.ft||'',ord:m&&(p.me||[]).includes(m)?TX.boa:''})}).join('')+
       opBtn('multi','__nenhum',R.lugares.length===0,TX.nenhum,'')+'</div>'}
   else if(k==='fim'){h+=resumo(R)}
   corpo.innerHTML=h;corpo.scrollTop=0;
@@ -554,6 +554,8 @@ function cartao(){
   const p=pe.querySelector('.pul');if(p)p.onclick=()=>{if(k==='nome')R.nome='';if(k==='intencao')R.intencao='';if(k==='interesses')R.interesses=[];guardarResp();avancar()};
   setTimeout(()=>{if(!F)return;const f=inp||corpo.querySelector('#wrt-mes')||corpo.querySelector('.op[aria-checked=true],.op[aria-pressed=true]')||corpo.querySelector('.op')||prox;f.focus({preventScroll:true})},50);
 }
+function preSel(lista,n){if(!lista.length)return [];const sem=lista[0];const raio=n<=2?400:n<=3?1200:2500;
+  const perto=lista.filter(p=>km(sem,p)<=raio);const out=perto.slice(0,n);if(out.length<Math.min(n,2)){lista.forEach(p=>{if(out.length<Math.min(n,2)&&!out.includes(p))out.push(p)})}return out}
 function chaveSug(R){return [R.regiao,(R.interesses||[]).join('.'),R.exp,R.mes,R.duracao].join('|')}
 function avancar(){F.i++;F.R._i=F.i;guardarResp();cartao()}
 function nomeTipo(t){const o=TX.tipoO.find(x=>x[0]===t);return o?o[1]:t}
