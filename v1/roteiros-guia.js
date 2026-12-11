@@ -452,8 +452,10 @@ function fecharTut(){const S=tut;if(!S)return;tut=null;S.off();S.raiz.remove();
    ========================================================= */
 function regiao(p){ const pa=p.pa||'',x=p.x,y=p.y;
   if(p.l==='P'||y<-60||y>75) return 'POL'; if(/Bra[sz]il|Brésil/.test(pa)) return 'BR';
-  if(x>-82&&x<-34&&y<13) return 'SA'; if(y>13&&x<-50) return 'NA'; if(y>35&&x>-25&&x<45) return 'EU';
-  if(x>-20&&x<52&&y>-36&&y<37) return 'AF'; if(x>110&&y<-10) return 'OC'; return 'AS'; }
+  if(x<-30){ if(y>13) return 'NA'; return x>-95?'SA':'OC'; }
+  if(y>35&&x<45) return 'EU';
+  if(x>34.6&&y>29&&x<62) return 'AS'; if(x<52&&y>-36&&y<37) return 'AF'; if(x<62&&y<-10&&y>-36) return 'AF';
+  if((x>110&&y<-10)||(x>150&&y<30)) return 'OC'; return 'AS'; }
 const DIFMAX={iniciante:2,intermediario:3,experiente:4,expert:5};
 const NLUG={1:1,3:2,7:3,14:5,21:7};
 function km(a,b){const R=Math.PI/180,dLat=(b.y-a.y)*R,dLon=(b.x-a.x)*R;const s=Math.sin(dLat/2)**2+Math.cos(a.y*R)*Math.cos(b.y*R)*Math.sin(dLon/2)**2;return 6371*2*Math.atan2(Math.sqrt(s),Math.sqrt(1-s))}
