@@ -69,7 +69,7 @@ pt:{
  meses:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'], mesQ:'Mês', anoQ:'Ano', naoSei:'Ainda não sei',
  sim:'Sim', nao:'Não',
  dif:['Fácil','Fácil','Moderado','Exigente','Muito exigente','Extremo'], melhor:'Melhor época', boa:'Boa época', nenhum:'Nenhum por enquanto, prefiro escolher no mapa', semSug:'Não achamos lugares com todas essas escolhas. Mostramos os mais próximos do que você pediu.',
- rNome:'Nome', rTipo:'Tipo', rQuem:'Quem vai', rQuando:'Quando', rDur:'Duração', rLug:'Lugares', rPess:'pessoas', semLug:'Nenhum lugar ainda',
+ rNome:'Nome', rTipo:'Tipo', rQuem:'Quem vai', rQuando:'Quando', rDur:'Duração', rOnde:'Onde', rLug:'Lugares', rPess:'pessoas', semLug:'Nenhum lugar ainda',
  nomePad:'Meu roteiro', pronto:'Seu roteiro está pronto', prontoT:'Criamos o roteiro com {n} lugares. Agora revise cada etapa à esquerda, a começar pelo mapa. Quer ver como usar o construtor',
  prontoT0:'Criamos o roteiro. Agora escolha os lugares no mapa e revise cada etapa à esquerda. Quer ver como usar o construtor',
  verTut:'Ver como usar', depois:'Agora não', erroLS:'Não foi possível guardar o roteiro neste navegador. Verifique se ele permite guardar dados de sites.'
@@ -125,7 +125,7 @@ en:{
  meses:['January','February','March','April','May','June','July','August','September','October','November','December'], mesQ:'Month', anoQ:'Year', naoSei:'Not sure yet',
  sim:'Yes', nao:'No',
  dif:['Easy','Easy','Moderate','Demanding','Very demanding','Extreme'], melhor:'Best season', boa:'Good season', nenhum:'None for now, I would rather choose on the map', semSug:'We found no places matching all those choices. Here are the closest to what you asked for.',
- rNome:'Name', rTipo:'Type', rQuem:'Who is going', rQuando:'When', rDur:'Length', rLug:'Places', rPess:'people', semLug:'No places yet',
+ rNome:'Name', rTipo:'Type', rQuem:'Who is going', rQuando:'When', rDur:'Length', rOnde:'Where', rLug:'Places', rPess:'people', semLug:'No places yet',
  nomePad:'My journey', pronto:'Your journey is ready', prontoT:'We created the journey with {n} places. Now review each step on the left, starting with the map. Would you like to see how to use the planner',
  prontoT0:'We created the journey. Now choose places on the map and review each step on the left. Would you like to see how to use the planner',
  verTut:'Show me how', depois:'Not now', erroLS:'The journey could not be saved in this browser. Check that it allows websites to store data.'
@@ -181,7 +181,7 @@ es:{
  meses:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], mesQ:'Mes', anoQ:'Año', naoSei:'Todavía no lo sé',
  sim:'Sí', nao:'No',
  dif:['Fácil','Fácil','Moderado','Exigente','Muy exigente','Extremo'], melhor:'Mejor época', boa:'Buena época', nenhum:'Ninguno por ahora, prefiero elegir en el mapa', semSug:'No encontramos lugares con todas esas elecciones. Mostramos los más cercanos a lo que pediste.',
- rNome:'Nombre', rTipo:'Tipo', rQuem:'Quién va', rQuando:'Cuándo', rDur:'Duración', rLug:'Lugares', rPess:'personas', semLug:'Todavía ningún lugar',
+ rNome:'Nombre', rTipo:'Tipo', rQuem:'Quién va', rQuando:'Cuándo', rDur:'Duración', rOnde:'Dónde', rLug:'Lugares', rPess:'personas', semLug:'Todavía ningún lugar',
  nomePad:'Mi itinerario', pronto:'Tu itinerario está listo', prontoT:'Creamos el itinerario con {n} lugares. Ahora revisa cada etapa a la izquierda, empezando por el mapa. ¿Quieres ver cómo usar el planificador?',
  prontoT0:'Creamos el itinerario. Ahora elige los lugares en el mapa y revisa cada etapa a la izquierda. ¿Quieres ver cómo usar el planificador?',
  verTut:'Ver cómo usarlo', depois:'Ahora no', erroLS:'No fue posible guardar el itinerario en este navegador. Verifica que permita guardar datos de sitios.'
@@ -237,7 +237,7 @@ fr:{
  meses:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'], mesQ:'Mois', anoQ:'Année', naoSei:'Je ne sais pas encore',
  sim:'Oui', nao:'Non',
  dif:['Facile','Facile','Modéré','Exigeant','Très exigeant','Extrême'], melhor:'Meilleure saison', boa:'Bonne saison', nenhum:'Aucun pour l’instant, je préfère choisir sur la carte', semSug:'Aucun lieu ne correspond à tous ces choix. Voici les plus proches de votre demande.',
- rNome:'Nom', rTipo:'Type', rQuem:'Qui part', rQuando:'Quand', rDur:'Durée', rLug:'Lieux', rPess:'personnes', semLug:'Aucun lieu pour l’instant',
+ rNome:'Nom', rTipo:'Type', rQuem:'Qui part', rQuando:'Quand', rDur:'Durée', rOnde:'Où', rLug:'Lieux', rPess:'personnes', semLug:'Aucun lieu pour l’instant',
  nomePad:'Mon itinéraire', pronto:'Votre itinéraire est prêt', prontoT:'Nous avons créé l’itinéraire avec {n} lieux. Relisez maintenant chaque étape à gauche, en commençant par la carte.',
  prontoT0:'Nous avons créé l’itinéraire. Choisissez maintenant les lieux sur la carte et relisez chaque étape à gauche.',
  verTut:'Voir comment l’utiliser', depois:'Pas maintenant', erroLS:'Impossible d’enregistrer l’itinéraire dans ce navigateur. Vérifiez qu’il autorise les sites à garder des données.'
@@ -569,7 +569,7 @@ function resumo(R){
   const lug=(R.lugares||[]).map(r=>PTX[r]).filter(Boolean);
   const row=(a,b)=>'<tr><td>'+esc(a)+'</td><td>'+b+'</td></tr>';
   return '<table class="res">'+row(TX.rNome,esc(R.nome||nomePadrao(R)))+row(TX.rTipo,esc((R.tipos||[]).map(nomeTipo).join(', ')))+
-    row(TX.rQuem,esc(quem+' · '+pes+' '+TX.rPess))+row(TX.rQuando,esc(quando))+row(TX.rDur,esc(dur+(reg?' · '+reg:'')))+
+    row(TX.rQuem,esc(quem+' · '+pes+' '+TX.rPess))+row(TX.rQuando,esc(quando))+row(TX.rDur,esc(dur))+row(TX.rOnde,esc(reg||''))+
     row(TX.rLug,lug.length?lug.map(p=>esc(p.n)).join('<br>'):esc(TX.semLug))+'</table>';
 }
 function nomePadrao(R){const reg=R.regiao&&R.regiao!=='*'?(TX.regO.find(x=>x[0]===R.regiao)||[])[1]:'';const t=nomeTipo((R.tipos||['aventura'])[0]);return reg?t+' · '+reg:TX.nomePad}
