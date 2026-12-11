@@ -397,7 +397,8 @@ function tutorial(modo){
     if(S.i>=0){const p=P[S.i];if(p.antes)await p.antes();S.alvo=p.alvo();
       if(S.alvo){const r=S.alvo.getBoundingClientRect();const cel=innerWidth<700;const folga=cel?innerHeight*.42:90;
         if(r.top<folga||r.bottom>innerHeight-(cel?innerHeight*.08:40)||r.height>innerHeight){S.alvo.scrollIntoView({block:r.height>innerHeight*.6?'start':'center',behavior:'instant'});await espera(80);
-          if(cel){const r2=S.alvo.getBoundingClientRect();const alvoTopo=Math.min(innerHeight*.5,Math.max(innerHeight*.08,innerHeight*.5-r2.height/2));window.scrollBy(0,r2.top-alvoTopo);await espera(60)}}}}
+          if(cel){const r2=S.alvo.getBoundingClientRect();const alvoTopo=Math.min(innerHeight*.5,Math.max(innerHeight*.08,innerHeight*.5-r2.height/2));window.scrollBy(0,r2.top-alvoTopo);await espera(60)}}
+        const r3=S.alvo.getBoundingClientRect();if(!cel&&r3.width>innerWidth*.5&&r3.height<innerHeight*.45&&innerHeight-r3.bottom<340){window.scrollBy(0,Math.min(r3.top-90,r3.bottom-(innerHeight-340)));await espera(60)}}}
     render()}finally{S.ocupado=false}}
   function render(){cx.innerHTML=html();ligar();posicionar(true)}
   function posicionar(){
